@@ -1,13 +1,10 @@
 # CyberSim
 
-A **sandboxed, block-based cyber-defense simulator** for learning how malware
-spreads and how defenses stop it — without writing, running, or producing any
-real malicious code.
+A browser-based teaching demo that models how an infection moves through a fictional network. Assemble a sequence of blocks and compare the results before and after patching or isolating a simulated computer.
 
-> ⚠️ **This is a simulation, not a tool.** Every "node", "file", and "packet"
-> is a plain in-memory object. No block performs real I/O. The most "dangerous"
-> thing the engine can do is flip a boolean on a fake object. It cannot infect,
-> encrypt, or contact anything outside the page.
+[Run the demo](#run-it) · [Explore the model](engine.js)
+
+All devices, files and packets exist only in memory. The simulation never contacts a real network, modifies real files or executes malware.
 
 ## What it teaches
 
